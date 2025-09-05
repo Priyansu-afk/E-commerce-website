@@ -1,0 +1,422 @@
+/* Advanced background with animated gradient */
+@keyframes gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes float {
+    0% { transform: translatey(0px); }
+    50% { transform: translatey(-20px); }
+    100% { transform: translatey(0px); }
+}
+
+.loginsignup {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #1a1a1a, #333333);
+    padding: 40px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle background elements */
+.loginsignup::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(204, 0, 0, 0.05);
+    border-radius: 50%;
+    top: -100px;
+    right: -100px;
+    z-index: 1;
+}
+
+.loginsignup::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(204, 0, 0, 0.05);
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    bottom: -50px;
+    left: -50px;
+    z-index: 1;
+}
+
+.loginsignup-container {
+    width: 450px;
+    background: #1a1a1a;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 
+                0 5px 15px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    z-index: 2;
+    transform: perspective(1000px) rotateX(0deg);
+    border: 1px solid #333;
+}
+
+.loginsignup-container:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 
+                0 10px 20px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    transform: perspective(1000px) rotateX(2deg);
+}
+
+/* Red accent border */
+.loginsignup-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #cc0000;
+    z-index: 1;
+}
+
+/* Modern heading with gradient text */
+@keyframes shine {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+}
+
+.loginsignup-container h1 {
+    margin: 10px 0 30px;
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 0.8px;
+    color: #ffffff;
+    position: relative;
+    text-shadow: 0px 0px 5px rgba(204, 0, 0, 0.3);
+}
+
+.loginsignup-container h1::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 3px;
+    background: #cc0000;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+.loginsignup-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 25px;
+    position: relative;
+}
+
+/* Advanced floating label inputs */
+.loginsignup-fields input {
+    height: 60px;
+    width: 100%;
+    padding: 0 20px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    outline: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: #2a2a2a;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 
+                inset 0 2px 5px rgba(0, 0, 0, 0.05);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+.loginsignup-fields input:focus {
+    border-color: #cc0000;
+    box-shadow: 0 5px 15px rgba(204, 0, 0, 0.2), 
+                inset 0 2px 5px rgba(0, 0, 0, 0.05);
+    background-color: #2a2a2a;
+    transform: translateY(-2px);
+}
+
+/* Clean button style */
+.loginsignup-container button {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    color: white;
+    background: #cc0000;
+    margin-top: 35px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+/* Button subtle shine effect */
+.loginsignup-container button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent, 
+        rgba(255, 255, 255, 0.1), 
+        transparent
+    );
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.loginsignup-container button:hover::before {
+    left: 100%;
+}
+
+.loginsignup-container button:hover {
+    transform: translateY(-3px);
+    background: #990000;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.loginsignup-container button:active {
+    transform: translateY(2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Modern toggle link with hover effect */
+.loginsignup-login {
+    margin-top: 30px;
+    color: #cccccc;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    position: relative;
+    padding: 10px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.loginsignup-login span {
+    color: #cc0000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    padding: 2px 4px;
+}
+
+.loginsignup-login span::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background: #cc0000;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s;
+}
+
+.loginsignup-login span:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* Styled custom checkbox */
+.loginsignup-agree {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 30px;
+    color: #cccccc;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px 0;
+    position: relative;
+}
+
+/* Hiding the default checkbox */
+.loginsignup-agree input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+/* Creating a custom checkbox */
+.loginsignup-agree p {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.loginsignup-agree p::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(204, 0, 0, 0.5);
+    border-radius: 4px;
+    background-color: #2a2a2a;
+    transition: all 0.3s;
+}
+
+.loginsignup-agree input[type="checkbox"]:checked ~ p::before {
+    background: #cc0000;
+    border-color: transparent;
+}
+
+.loginsignup-agree p::after {
+    content: '✓';
+    position: absolute;
+    left: 6px;
+    top: 1px;
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+    transition: all 0.2s;
+}
+
+.loginsignup-agree input[type="checkbox"]:checked ~ p::after {
+    opacity: 1;
+}
+
+/* Modern responsive design with enhanced mobile experience */
+@media (max-width: 1280px) {
+    .loginsignup {
+        padding: 30px;
+    }
+    
+    .loginsignup-container {
+        width: 480px;
+        max-width: 90%;
+        padding: 35px;
+    }
+    
+    .loginsignup-container::before,
+    .loginsignup-container::after {
+        animation-duration: 10s;
+    }
+}
+
+@media (max-width: 800px) {
+    .loginsignup-container {
+        padding: 30px;
+        width: 450px;
+        max-width: 90%;
+    }
+    
+    .loginsignup-container h1 {
+        font-size: 26px;
+    }
+    
+    .loginsignup-container h1::after {
+        width: 50px;
+    }
+    
+    .loginsignup-fields input {
+        height: 55px;
+    }
+    
+    .loginsignup-container button {
+        height: 55px;
+        font-size: 16px;
+        letter-spacing: 0.8px;
+    }
+    
+    .loginsignup-login {
+        font-size: 15px;
+    }
+    
+    /* Simplify for mobile */
+    .loginsignup-container {
+        border-radius: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .loginsignup-container {
+        padding: 25px;
+        width: 95%;
+        max-width: 360px;
+        border-radius: 16px;
+    }
+    
+    .loginsignup-container h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    
+    .loginsignup-container h1::after {
+        width: 40px;
+        bottom: -8px;
+    }
+    
+    .loginsignup-fields {
+        gap: 15px;
+    }
+    
+    .loginsignup-fields input {
+        font-size: 15px;
+        height: 50px;
+        border-radius: 10px;
+    }
+    
+    .loginsignup-container button {
+        height: 50px;
+        margin-top: 25px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+    
+    .loginsignup-login {
+        font-size: 14px;
+        margin-top: 20px;
+        padding: 8px 0;
+    }
+    
+    .loginsignup-agree {
+        font-size: 13px;
+    }
+    
+    /* Optimize animation effects for mobile */
+    .loginsignup-container:hover {
+        transform: none;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2), 
+                    0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .loginsignup-fields input:focus {
+        transform: translateY(-1px);
+    }
+    
+    .loginsignup-container button:hover {
+        transform: translateY(-2px);
+        letter-spacing: 1px;
+    }
+}

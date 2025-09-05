@@ -1,0 +1,132 @@
+.descriptionbox {
+  margin: 120px 170px;
+}
+
+.descriptionbox-navigator {
+  display: flex;
+}
+
+.descriptionbox-nav-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  width: 171px;
+  height: 70px;
+  border: 1px solid #d0d0d0;
+  cursor: pointer;
+}
+
+.descriptionbox-nav-box.fade {
+  background: #fbfbfb;
+  color: #555;
+}
+
+.descriptionbox-description {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  border: 1px solid #d0d0d0;
+  padding: 48px;
+  padding-bottom: 70px;
+  font-size: 15px;
+  color: #333;
+}
+
+@media(max-width:1280px){
+   .descriptionbox{
+    margin:60px;
+   }
+}
+
+@media(max-width:800px){
+   .descriptionbox{
+    margin:60px 20px;
+   }
+   .descriptionbox-description{
+    font-size:14px;
+   }
+    
+}
+
+ /* DescriptionBox.css */
+
+/* .descriptionbox {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.descriptionbox-navigator {
+  display: flex;
+  border-bottom: 2px solid #f0f0f0;
+  background: #f9f9f9;
+}
+
+.descriptionbox-nav-box {
+  flex: 1;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #007bff;
+  background: #ffffff;
+  cursor: pointer;
+  border-bottom: 3px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+.descriptionbox-nav-box.fade {
+  color: #666;
+  background-color: #f7f7f7;
+  border-bottom: 3px solid transparent;
+}
+
+.descriptionbox-nav-box.fade:hover {
+  color: #007bff;
+  background-color: #f0f8ff;
+}
+
+.descriptionbox-description {
+  padding: 32px;
+  background-color: #fcfcfc;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.7;
+  transition: background-color 0.3s ease;
+}
+
+.descriptionbox-description:hover {
+  background-color: #fefefe;
+}
+
+.descriptionbox-description p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .descriptionbox {
+    margin: 40px 16px;
+  }
+
+  .descriptionbox-navigator {
+    flex-direction: column;
+  }
+
+  .descriptionbox-nav-box {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .descriptionbox-description {
+    padding: 20px;
+    font-size: 15px;
+  }
+} */
